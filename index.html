@@ -1,0 +1,23 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo P2P Colaborativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Quadro de Desenho P2P</h1>
+    <div id="status">
+        <p>Seu ID: <span id="my-id">Carregando...</span></p>
+        <p>Jogadores Conectados: <span id="connected-players">0</span></p>
+        <p>Sua cor: <span id="my-color-display"></span></p>
+        <button id="connect-button">Conectar-se ao Jogo</button>
+        <p id="message"></p>
+    </div>
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+    <script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
